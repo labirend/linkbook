@@ -1,0 +1,276 @@
+class AppStrings {
+  static const Map<String, Map<String, String>> _localizedStrings = {
+    'tr': {
+      // App
+      'appName': 'Linkbook',
+      
+      // Home
+      'home': 'Ana Sayfa',
+      'myLists': 'Listelerim',
+      'uncategorized': 'Kategorisiz',
+      'noLists': 'Henüz liste oluşturmadınız',
+      'createFirstList': 'İlk listenizi oluşturun',
+      'links': 'bağlantı',
+      
+      // Actions
+      'add': 'Ekle',
+      'save': 'Kaydet',
+      'cancel': 'İptal',
+      'delete': 'Sil',
+      'edit': 'Düzenle',
+      'move': 'Taşı',
+      'copy': 'Kopyala',
+      'restore': 'Geri Yükle',
+      'selectAll': 'Tümünü Seç',
+      'deselectAll': 'Seçimi Kaldır',
+      
+      // Links
+      'addLink': 'Bağlantı Ekle',
+      'editLink': 'Bağlantıyı Düzenle',
+      'linkUrl': 'Bağlantı',
+      'linkTitle': 'Başlık',
+      'selectList': 'Liste Seç',
+      'noListSelected': 'Kategorisiz',
+      'pasteLink': 'Bağlantıyı Yapıştır',
+      'linkCopied': 'Bağlantı kopyalandı',
+      'linkAdded': 'Bağlantı eklendi',
+      'linkDeleted': 'Bağlantı silindi',
+      'linkRestored': 'Bağlantı geri yüklendi',
+      'invalidUrl': 'Geçersiz URL',
+      'enterUrl': 'URL girin',
+      'noLinks': 'Bu listede bağlantı yok',
+      'addFirstLink': 'İlk bağlantınızı ekleyin',
+      
+      // Lists
+      'addList': 'Liste Ekle',
+      'editList': 'Listeyi Düzenle',
+      'createNewList': 'Yeni liste ekle',
+      'importList': 'Listeyi içe aktar',
+      'listName': 'Liste Adı',
+      'enterListName': 'Liste adı girin',
+      'listDeleted': 'Liste silindi',
+      'deleteListConfirm': 'Bu listeyi silmek istediğinize emin misiniz?',
+      'willBePermanentlyDeleted': '(Kalıcı olarak silinir)',
+      'linksWillBeUncategorized': 'Listedeki bağlantılar kategorisiz olarak taşınacak.',
+      
+      // Trash
+      'trash': 'Çöp Kutusu',
+      'emptyTrash': 'Çöp Kutusunu Boşalt',
+      'trashEmpty': 'Çöp kutusu boş',
+      'deletedItems': 'Silinen öğeler 30 gün sonra otomatik silinir',
+      'permanentDelete': 'Kalıcı olarak sil',
+      'permanentDeleteConfirm': 'Bu bağlantı kalıcı olarak silinecek. Bu işlem geri alınamaz.',
+      
+      // Search
+      'search': 'Ara',
+      'searchLinks': 'Bağlantılarda ara...',
+      'noResults': 'Sonuç bulunamadı',
+      
+      // Settings
+      'settings': 'Ayarlar',
+      'appearance': 'Görünüm',
+      'viewMode': 'Görünüm',
+      'listView': 'Liste',
+      'gridView': 'Grid',
+      'theme': 'Tema',
+      'themeBlack': 'Oniks',
+      'themeBlue': 'Safir',
+      'themePurple': 'Ametist',
+      'themeRed': 'Yakut',
+      'themeWhite': 'Kuars',
+      'language': 'Dil',
+      'turkish': 'Türkçe',
+      'english': 'English',
+      'browser': 'Tarayıcı',
+      'inAppBrowser': 'Uygulama içi',
+      'externalBrowser': 'Harici',
+      'security': 'Güvenlik',
+      'pinLock': 'PIN Kilidi',
+      'setPin': 'PIN Ayarla',
+      'changePin': 'PIN Değiştir',
+      'removePin': 'PIN Kaldır',
+      'enterPin': 'PIN girin',
+      'confirmPin': 'PIN tekrar girin',
+      'pinMismatch': 'PIN eşleşmiyor',
+      'pinSet': 'PIN ayarlandı',
+      'pinRemoved': 'PIN kaldırıldı',
+      'wrongPin': 'Yanlış PIN',
+      
+      // Backup
+      'backup': 'Yedekleme',
+      'googleDrive': 'Google ile Yedekle',
+      'backupNow': 'Verileri Yedekle',
+      'restoreBackup': 'Yedeklemeyi Kaldır',
+      'lastBackup': 'Son yedekleme',
+      'never': 'Hiç',
+      'backupSuccess': 'Yedekleme başarılı',
+      'backupFailed': 'Yedekleme başarısız',
+      'restoreSuccess': 'Geri yükleme başarılı',
+      'restoreFailed': 'Geri yükleme başarısız',
+      'restoreConfirm': 'Mevcut veriler silinecek. Devam etmek istiyor musunuz?',
+      'signIn': 'Giriş Yap',
+      'signOut': 'Çıkış Yap',
+      'deleteData': 'Verileri Sil',
+      'deleteDataConfirm': 'Cihazınızdaki tüm bağlantılar ve listeler kalıcı olarak silinecektir. Bu işlem geri alınamaz.',
+      'deleteDataConfirmWithCloud': 'Google hesabınız kaldırılacak ve tüm verileriniz (bulut ve cihaz) kalıcı olarak silinecektir. Bu işlem geri alınamaz.',
+      'deleteDataSuccess': 'Tüm verileriniz başarıyla silindi.',
+      'deleteDataFailed': 'Verileri silme işlemi başarısız oldu. Lütfen tekrar deneyin.',
+      'signedInAs': 'Giriş yapıldı:',
+      
+      // Bulk actions
+      'selectedItems': 'öğe seçildi',
+      'moveToList': 'Listeye Taşı',
+      'deleteSelected': 'Seçilenleri Sil',
+      
+      // Misc
+      'loading': 'Yükleniyor...',
+      'error': 'Hata',
+      'success': 'Başarılı',
+      'confirm': 'Onayla',
+      'yes': 'Evet',
+      'no': 'Hayır',
+      'openInBrowser': 'Tarayıcıda Aç',
+      'shareLink': 'Bağlantıyı Paylaş',
+      'listAddedToYourList': 'listenize eklendi!',
+    },
+    'en': {
+      // App
+      'appName': 'Linkbook',
+      
+      // Home
+      'home': 'Home',
+      'myLists': 'My Lists',
+      'uncategorized': 'Uncategorized',
+      'noLists': 'No lists created yet',
+      'createFirstList': 'Create your first list',
+      'links': 'links',
+      
+      // Actions
+      'add': 'Add',
+      'save': 'Save',
+      'cancel': 'Cancel',
+      'delete': 'Delete',
+      'edit': 'Edit',
+      'move': 'Move',
+      'copy': 'Copy',
+      'restore': 'Restore',
+      'selectAll': 'Select All',
+      'deselectAll': 'Deselect All',
+      
+      // Links
+      'addLink': 'Add Link',
+      'editLink': 'Edit Link',
+      'linkUrl': 'Link',
+      'linkTitle': 'Title',
+      'selectList': 'Select List',
+      'noListSelected': 'Uncategorized',
+      'pasteLink': 'Paste Link',
+      'linkCopied': 'Link copied',
+      'linkAdded': 'Link added',
+      'linkDeleted': 'Link deleted',
+      'linkRestored': 'Link restored',
+      'invalidUrl': 'Invalid URL',
+      'enterUrl': 'Enter URL',
+      'noLinks': 'No links in this list',
+      'addFirstLink': 'Add your first link',
+      
+      // Lists
+      'addList': 'Add List',
+      'editList': 'Edit List',
+      'createNewList': 'Create new list',
+      'importList': 'Import List',
+      'listName': 'List Name',
+      'enterListName': 'Enter list name',
+      'listDeleted': 'List deleted',
+      'deleteListConfirm': 'Are you sure you want to delete this list?',
+      'willBePermanentlyDeleted': '(Will be permanently deleted)',
+      'linksWillBeUncategorized': 'Links in this list will be moved to uncategorized.',
+      
+      // Trash
+      'trash': 'Trash',
+      'emptyTrash': 'Empty Trash',
+      'trashEmpty': 'Trash is empty',
+      'deletedItems': 'Deleted items are automatically removed after 30 days',
+      'permanentDelete': 'Delete permanently',
+      'permanentDeleteConfirm': 'This link will be permanently deleted. This action cannot be undone.',
+      
+      // Search
+      'search': 'Search',
+      'searchLinks': 'Search links...',
+      'noResults': 'No results found',
+      
+      // Settings
+      'settings': 'Settings',
+      'appearance': 'Appearance',
+      'viewMode': 'View Mode',
+      'listView': 'List',
+      'gridView': 'Grid',
+      'theme': 'Theme',
+      'themeBlack': 'Onyx',
+      'themeBlue': 'Sapphire',
+      'themePurple': 'Amethyst',
+      'themeRed': 'Ruby',
+      'themeWhite': 'Quartz',
+      'language': 'Language',
+      'turkish': 'Türkçe',
+      'english': 'English',
+      'browser': 'Browser',
+      'inAppBrowser': 'In-app',
+      'externalBrowser': 'External',
+      'security': 'Security',
+      'pinLock': 'PIN Lock',
+      'setPin': 'Set PIN',
+      'changePin': 'Change PIN',
+      'removePin': 'Remove PIN',
+      'enterPin': 'Enter PIN',
+      'confirmPin': 'Confirm PIN',
+      'pinMismatch': 'PIN does not match',
+      'pinSet': 'PIN set',
+      'pinRemoved': 'PIN removed',
+      'wrongPin': 'Wrong PIN',
+      
+      // Backup
+      'backup': 'Backup',
+      'googleDrive': 'Backup with Google',
+      'backupNow': 'Backup Now',
+      'restoreBackup': 'Restore Backup',
+      'lastBackup': 'Last backup',
+      'never': 'Never',
+      'backupSuccess': 'Backup successful',
+      'backupFailed': 'Backup failed',
+      'restoreSuccess': 'Restore successful',
+      'restoreFailed': 'Restore failed',
+      'restoreConfirm': 'Current data will be deleted. Do you want to continue?',
+      'signIn': 'Sign In',
+      'signOut': 'Sign Out',
+      'signedInAs': 'Signed in as:',
+      'deleteData': 'Delete Data',
+      'deleteDataConfirm': 'All your links and lists on this device will be permanently deleted. This action cannot be undone.',
+      'deleteDataConfirmWithCloud': 'Your Google account will be removed and all your data (cloud and device) will be permanently deleted. This action cannot be undone.',
+      'deleteDataSuccess': 'All your data has been successfully deleted.',
+      'deleteDataFailed': 'Failed to delete data. Please try again.',
+      
+      // Bulk actions
+      'selectedItems': 'items selected',
+      'moveToList': 'Move to List',
+      'deleteSelected': 'Delete Selected',
+      
+      // Misc
+      'loading': 'Loading...',
+      'error': 'Error',
+      'success': 'Success',
+      'confirm': 'Confirm',
+      'yes': 'Yes',
+      'no': 'No',
+      'openInBrowser': 'Open in Browser',
+      'shareLink': 'Share Link',
+      'listAddedToYourList': 'added to your list!',
+    },
+  };
+
+  static String get(String key, String languageCode) {
+    return _localizedStrings[languageCode]?[key] ?? 
+           _localizedStrings['en']?[key] ?? 
+           key;
+  }
+}
